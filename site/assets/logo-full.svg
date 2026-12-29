@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 72" width="320" height="72" role="img" aria-label="卡农 Kanon">
+  <title>卡农 Kanon — 完整标志</title>
+  <svg x="4" y="4" width="64" height="64" viewBox="0 0 64 64">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.9">
+    <path d="M24 9 H41 Q45 9 45 13 V31" stroke="#0078D4"/>
+    <path d="M19 15 H36 Q40 15 40 19 V36" stroke="#0078D4"/>
+    <path d="M14 21 H31 Q35 21 35 25 V37" stroke="#111827"/>
+    <path d="M35 37 Q31 43 27 44" stroke="#111827"/>
+    <circle cx="23" cy="44" r="7.8" fill="#111827" stroke="none"/>
+  </g>
+  </svg>
+  <text x="80" y="40" font-family="'霞鹜文楷','Cascadia Code',sans-serif" font-size="34" font-weight="600" fill="#111827">卡农</text>
+  <text x="82" y="60" font-family="'Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="4.5" fill="#6B7280">KANON</text>
+</svg>

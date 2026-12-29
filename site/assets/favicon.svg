@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="卡农 Kanon">
+  <title>卡农 Kanon — favicon</title>
+  <!-- 16px 下两道回响会糊，压成「音符 + 一道回响」；整体缩 0.78 留出边距，否则贴边发闷 -->
+  <g transform="translate(2.2,2.2) scale(0.78)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+    <path d="M8 2 H12.5 Q14 2 14 3.5 V7" stroke="#0078D4"/>
+    <path d="M3 5 H7.5 Q9 5 9 6.5 V11" stroke="#111827"/>
+    <circle cx="4.6" cy="11.6" r="2.6" fill="#111827" stroke="none"/>
+  </g>
+</svg>
